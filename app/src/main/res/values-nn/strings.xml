@@ -1,2 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
+<resources>
+    <string name="app_launcher_name">Galleri</string>
+    <string name="edit">Gjer om</string>
+    <string name="open_camera">Opna kameraet</string>
+    <string name="pin_folder">Fest mappa</string>
+    <string name="unpin_folder">Løys mappa</string>
+    <string name="pin_to_the_top">Fest øvst</string>
+    <string name="show_all">Syn innhaldet i alle mapper</string>
+    <string name="all_folders">Alle mapper</string>
+    <string name="folder_view">Byt til mappesyning</string>
+    <string name="other_folder">Anna mappe</string>
+    <string name="show_on_map">Syn på kartet</string>
+    <string name="unknown_location">Ukjend plassering</string>
+    <string name="volume">Ljodstyrke</string>
+    <string name="brightness">Ljosstyrke</string>
+    <string name="force_portrait">Tvinga portrettmodus</string>
+    <string name="force_landscape">Tvinga landskapsmodus</string>
+    <string name="force_landscape_reverse">Tvinga landskapsmodus (vrengd)</string>
+    <string name="fix_date_taken">Retta dato på opptak</string>
+    <string name="fixing">Rettar…</string>
+    <string name="excluded">(utelatne)</string>
+    <string name="images">Bilete</string>
+    <string name="portraits">Portrett</string>
+    <string name="filter_media">Sil ut media</string>
+    <string name="by_folder">Mappe</string>
+    <string name="add_folder">Legg til mappe</string>
+    <string name="full_storage_permission_required">Fossify Galleri treng fullstendig tilgjenge for å syna alle bilete og videoar. Gå til Innstillingar &gt; Løyve &gt; Bilete og videoar &gt; Tillat alle.</string>
+</resources>
